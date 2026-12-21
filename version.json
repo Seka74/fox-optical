@@ -1,7 +1,9 @@
 {
-  "version": "1.0.0",
-  "mandatory": false,
-  "pageUrl": "https://seka74.github.io/fox-optical/",
-  "downloadUrl": "https://github.com/Seka74/fox-optical/releases/latest/download/FOX_Optical_Setup_v1.0.0.exe",
-  "notes": "الإصدار الرسمي الأول من FOX Optical v1.0.0 — أوفلاين 100% + إعداد Xprinter الفوري + متابعة FOX Live."
+  "version": "2.0.0",
+  "file": "FOX_Optical_Setup_v2.0.0.exe",
+  "sizeMB": 23.85,
+  "bytes": 25010452,
+  "sha256": "c93996e5f3169c9c7d111b4e57843cca53affe3c0a77867ee0ba0bdad5f8d9e8",
+  "downloadUrl": "https://github.com/Seka74/fox-optical/releases/download/v2.0.0/FOX_Optical_Setup_v2.0.0.exe",
+  "updatedAt": "2026-12-21T14:49:46.102Z"
 }
